@@ -1,6 +1,6 @@
 # Web Development Project 4 - _Veni Vinci - Movie Discovery_
 
-Submitted by: **Mateo Flores**
+Submitted by: 
 
 This web app: **A dynamic web application that allows users to discover random movies through the TMDB API. Users can explore new films with a single click and customize their experience by banning specific attributes (genres, years, or languages) they want to avoid. The app features a comprehensive ban list system that filters out unwanted content, a visual history gallery tracking all discovered movies with poster thumbnails and key details**
 
